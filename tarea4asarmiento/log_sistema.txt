@@ -1,0 +1,10 @@
+[2026-05-12 10:34:51] EXITO: Reserva para Alvaro
+[2026-05-12 10:34:51] EXITO: Reserva para Juan
+[2026-05-12 10:34:51] FALLA OPERACIÓN #3: Nombre inválido: debe tener al menos 3 caracteres.
+[2026-05-12 10:34:51] FALLA OPERACIÓN #4: Email 'sin_correo' no tiene formato correcto.
+[2026-05-12 10:34:51] ERROR: Parámetro inválido: La duración no puede ser negativa o cero.
+[2026-05-12 10:34:51] EXITO: Reserva para Lucia
+[2026-05-12 10:34:51] EXITO: Reserva para Carlos
+[2026-05-12 10:34:51] EXITO: Reserva para Ana
+[2026-05-12 10:34:51] ERROR: Parámetro inválido: La duración no puede ser negativa o cero.
+[2026-05-12 10:34:51] EXITO: Reserva para Elena
